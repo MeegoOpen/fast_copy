@@ -1,0 +1,12 @@
+{
+  "siteDomain": "https://project.feishu.cn",
+  "pluginId": "",
+  "pluginSecret": "",
+  "apiHostPrefix":"http://localhost:8081/proxy",
+  "resources": [
+    {
+      "id": "control_click_copy",
+      "entry": "./src/features/control_click_copy/index.tsx"
+    }
+  ]
+}

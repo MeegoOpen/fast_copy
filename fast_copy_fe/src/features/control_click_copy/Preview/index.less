@@ -1,0 +1,38 @@
+.preview-form {
+    .semi-form-field {
+      width: 100%;
+      padding-right: 0;
+      padding-left: 10px;
+      margin-bottom: 12px;
+    }
+  
+    &.semi-form-horizontal .semi-form-field:last-child {
+      margin-right: 0;
+    }
+  }
+  .preview-table {
+    border: 1px solid var(--semi-color-border);
+    border-radius: 8px;
+    .semi-table-thead > .semi-table-row > .semi-table-row-head {
+      border-bottom: 1px solid var(--semi-color-border);
+      border-right: 1px solid var(--semi-color-border);
+      &:last-child {
+        border-right: 0;
+      }
+    }
+    .semi-table-tbody > .semi-table-row > .semi-table-row-cell {
+      padding: 6px 6px 6px 16px;
+      border-right: 1px solid var(--semi-color-border);
+      &:last-child {
+        border-right: 0;
+      }
+    }
+    .semi-table-tbody > .semi-table-row {
+      &:last-child {
+        .semi-table-row-cell {
+          border-bottom: 0;
+        }
+      }
+    }
+  }
+  
